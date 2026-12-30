@@ -10,9 +10,9 @@
 
 # Save a human-readable dump of the knowledge base. The third argument
 # is the display type (attribute detail level).
-SaveKB("kb.kbb",G("kb"),2);
+SaveKB("kb.kbb",G.kb,2);
 
 # Export the same knowledge base as JSON.
-JsonKB("kb.json",G("kb"));
+JsonKB("kb.json",G.kb);
 
 @@CODE
